@@ -1,12 +1,12 @@
 # Custom Modrinth platforms
 
-Regular builds can load additional Modrinth-compatible platforms from `config/vintageresourcify/platforms.json`, relative to the Minecraft instance directory. The platform must implement the Modrinth v2 API; an arbitrary download website will not work.
+Regular builds can load additional Modrinth-compatible platforms from `config/vintageresourcify/platforms.json`. The platform must implement the Modrinth v2 API; an arbitrary download website will not work.
 
-CurseForge builds ignore this configuration. They support programmatic registration through [platform addon mods](Platform-Addons), including Modrinth-compatible providers.
+CurseForge builds ignore this configuration (because of CurseForge-imposed restrictions). They support programmatic registration through [platform addon mods](Platform-Addons), including Modrinth-compatible providers.
 
 ## Configuration
 
-Launch the regular build once to generate the file. It contains a disabled 67minecraft entry. Set `enabled` to `true` to enable it:
+The regular build already generates a disabled 67minecraft entry. Set `enabled` to `true` to enable it:
 
 ```json
 [
